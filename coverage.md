@@ -1,8 +1,8 @@
 # Code coverage
 
-Revision: `c1031d3d402361a7bf2131acd4475f5c98e12fec`. Movies passed: **46/46**. Unit test cases passed: **24139**.
+Revision: `eb9f1b6f0999218989c5ff0f5bf32d7b47ba8359`. Movies passed: **46/46**. Unit test cases passed: **24139**.
 
-[CI run and detailed coverage artifacts](https://github.com/sozud/mmx4/actions/runs/46398285979)
+[CI run and detailed coverage artifacts](https://github.com/sozud/mmx4/actions/runs/46418023864)
 
 | Metric | Movies | Unit tests | Total |
 | --- | --- | --- | --- |
@@ -462,7 +462,7 @@ Revision: `c1031d3d402361a7bf2131acd4475f5c98e12fec`. Movies passed: **46/46**. 
 
 ## Provenance
 
-- Generated: 2026-11-30T10:22:42.123259+00:00
+- Generated: 2026-11-30T12:29:08.046693+00:00
 - Binary SHA-256: `3e1efc580f312375ade65cc8b79439e79795932f8ec128d721c745e0e42c697c`
 - Manifest SHA-256: `09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d`
 - LLVM: `Ubuntu LLVM version 18.1.3`
