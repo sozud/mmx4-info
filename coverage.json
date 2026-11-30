@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "created": "2026-11-26T08:14:32.724771+00:00",
-  "revision": "4010f6d3d291f14857b9d5e073016946ab2e56bd",
-  "binary_sha256": "b883033e80463305fafa2ce9163f39dadc6047cff0d8929c0c0619b013867877",
+  "created": "2026-11-30T10:22:42.123259+00:00",
+  "revision": "c1031d3d402361a7bf2131acd4475f5c98e12fec",
+  "binary_sha256": "3e1efc580f312375ade65cc8b79439e79795932f8ec128d721c745e0e42c697c",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/45780386328",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/46398285979",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
   ],
   "totals": {
     "lines": {
-      "covered": 82238,
-      "count": 83742
+      "covered": 82255,
+      "count": 83763
     },
     "functions": {
       "covered": 4870,
       "count": 5042
     },
     "regions": {
-      "covered": 43810,
-      "count": 44393
+      "covered": 43868,
+      "count": 44451
     },
     "branches": {
-      "covered": 25953,
+      "covered": 25954,
       "count": 26364
     }
   },
@@ -301,16 +301,16 @@
     {
       "file": "src/main/1E1BC.c",
       "lines": {
-        "covered": 339,
-        "count": 342
+        "covered": 341,
+        "count": 344
       },
       "functions": {
         "covered": 7,
         "count": 7
       },
       "regions": {
-        "covered": 223,
-        "count": 224
+        "covered": 224,
+        "count": 225
       },
       "branches": {
         "covered": 172,
@@ -518,8 +518,8 @@
         "count": 11
       },
       "regions": {
-        "covered": 81,
-        "count": 83
+        "covered": 84,
+        "count": 86
       },
       "branches": {
         "covered": 37,
@@ -605,8 +605,8 @@
     {
       "file": "src/main/charge_glow.c",
       "lines": {
-        "covered": 26,
-        "count": 26
+        "covered": 27,
+        "count": 27
       },
       "functions": {
         "covered": 3,
@@ -1567,7 +1567,7 @@
         "count": 185
       },
       "branches": {
-        "covered": 132,
+        "covered": 133,
         "count": 138
       }
     },
@@ -1593,8 +1593,8 @@
     {
       "file": "src/main/items/item_00_breakable_wall.c",
       "lines": {
-        "covered": 38,
-        "count": 38
+        "covered": 39,
+        "count": 39
       },
       "functions": {
         "covered": 4,
@@ -1612,16 +1612,16 @@
     {
       "file": "src/main/items/item_01_stage_block.c",
       "lines": {
-        "covered": 219,
-        "count": 219
+        "covered": 220,
+        "count": 220
       },
       "functions": {
         "covered": 9,
         "count": 9
       },
       "regions": {
-        "covered": 145,
-        "count": 145
+        "covered": 148,
+        "count": 148
       },
       "branches": {
         "covered": 129,
@@ -1753,8 +1753,8 @@
         "count": 11
       },
       "regions": {
-        "covered": 99,
-        "count": 99
+        "covered": 100,
+        "count": 100
       },
       "branches": {
         "covered": 66,
@@ -1802,16 +1802,16 @@
     {
       "file": "src/main/items/item_11_teleporter.c",
       "lines": {
-        "covered": 141,
-        "count": 141
+        "covered": 142,
+        "count": 142
       },
       "functions": {
         "covered": 13,
         "count": 13
       },
       "regions": {
-        "covered": 52,
-        "count": 52
+        "covered": 53,
+        "count": 53
       },
       "branches": {
         "covered": 22,
@@ -2011,16 +2011,16 @@
     {
       "file": "src/main/items/item_22_layout_gate.c",
       "lines": {
-        "covered": 150,
-        "count": 150
+        "covered": 151,
+        "count": 151
       },
       "functions": {
         "covered": 11,
         "count": 11
       },
       "regions": {
-        "covered": 57,
-        "count": 57
+        "covered": 59,
+        "count": 59
       },
       "branches": {
         "covered": 39,
@@ -2437,8 +2437,8 @@
         "count": 47
       },
       "regions": {
-        "covered": 402,
-        "count": 402
+        "covered": 403,
+        "count": 403
       },
       "branches": {
         "covered": 226,
@@ -2627,8 +2627,8 @@
         "count": 55
       },
       "regions": {
-        "covered": 489,
-        "count": 489
+        "covered": 490,
+        "count": 490
       },
       "branches": {
         "covered": 296,
@@ -2912,8 +2912,8 @@
         "count": 25
       },
       "regions": {
-        "covered": 304,
-        "count": 304
+        "covered": 305,
+        "count": 305
       },
       "branches": {
         "covered": 182,
@@ -3102,8 +3102,8 @@
         "count": 57
       },
       "regions": {
-        "covered": 492,
-        "count": 492
+        "covered": 501,
+        "count": 501
       },
       "branches": {
         "covered": 318,
@@ -3178,8 +3178,8 @@
         "count": 7
       },
       "regions": {
-        "covered": 48,
-        "count": 48
+        "covered": 49,
+        "count": 49
       },
       "branches": {
         "covered": 28,
@@ -3311,8 +3311,8 @@
         "count": 58
       },
       "regions": {
-        "covered": 667,
-        "count": 671
+        "covered": 668,
+        "count": 672
       },
       "branches": {
         "covered": 385,
@@ -3349,8 +3349,8 @@
         "count": 56
       },
       "regions": {
-        "covered": 469,
-        "count": 470
+        "covered": 470,
+        "count": 471
       },
       "branches": {
         "covered": 301,
@@ -3368,8 +3368,8 @@
         "count": 67
       },
       "regions": {
-        "covered": 442,
-        "count": 443
+        "covered": 443,
+        "count": 444
       },
       "branches": {
         "covered": 244,
@@ -3425,8 +3425,8 @@
         "count": 95
       },
       "regions": {
-        "covered": 744,
-        "count": 748
+        "covered": 745,
+        "count": 749
       },
       "branches": {
         "covered": 390,
@@ -3444,8 +3444,8 @@
         "count": 64
       },
       "regions": {
-        "covered": 670,
-        "count": 679
+        "covered": 671,
+        "count": 680
       },
       "branches": {
         "covered": 371,
@@ -3501,8 +3501,8 @@
         "count": 45
       },
       "regions": {
-        "covered": 298,
-        "count": 299
+        "covered": 299,
+        "count": 300
       },
       "branches": {
         "covered": 162,
@@ -3520,8 +3520,8 @@
         "count": 70
       },
       "regions": {
-        "covered": 572,
-        "count": 598
+        "covered": 573,
+        "count": 599
       },
       "branches": {
         "covered": 315,
@@ -3539,8 +3539,8 @@
         "count": 43
       },
       "regions": {
-        "covered": 369,
-        "count": 369
+        "covered": 370,
+        "count": 370
       },
       "branches": {
         "covered": 208,
@@ -3577,8 +3577,8 @@
         "count": 76
       },
       "regions": {
-        "covered": 607,
-        "count": 607
+        "covered": 609,
+        "count": 609
       },
       "branches": {
         "covered": 337,
@@ -3596,8 +3596,8 @@
         "count": 85
       },
       "regions": {
-        "covered": 597,
-        "count": 597
+        "covered": 598,
+        "count": 598
       },
       "branches": {
         "covered": 297,
@@ -3672,8 +3672,8 @@
         "count": 47
       },
       "regions": {
-        "covered": 329,
-        "count": 330
+        "covered": 330,
+        "count": 331
       },
       "branches": {
         "covered": 164,
@@ -3691,8 +3691,8 @@
         "count": 68
       },
       "regions": {
-        "covered": 466,
-        "count": 466
+        "covered": 468,
+        "count": 468
       },
       "branches": {
         "covered": 266,
@@ -3710,8 +3710,8 @@
         "count": 45
       },
       "regions": {
-        "covered": 419,
-        "count": 419
+        "covered": 420,
+        "count": 420
       },
       "branches": {
         "covered": 258,
@@ -3740,16 +3740,16 @@
     {
       "file": "src/main/mech.c",
       "lines": {
-        "covered": 1463,
-        "count": 1475
+        "covered": 1464,
+        "count": 1476
       },
       "functions": {
         "covered": 56,
         "count": 58
       },
       "regions": {
-        "covered": 1146,
-        "count": 1148
+        "covered": 1147,
+        "count": 1149
       },
       "branches": {
         "covered": 627,
@@ -3987,8 +3987,8 @@
     {
       "file": "src/main/misc/misc_10_briefing_character.c",
       "lines": {
-        "covered": 48,
-        "count": 48
+        "covered": 49,
+        "count": 49
       },
       "functions": {
         "covered": 3,
@@ -4082,8 +4082,8 @@
     {
       "file": "src/main/misc/misc_15_vent.c",
       "lines": {
-        "covered": 36,
-        "count": 36
+        "covered": 38,
+        "count": 38
       },
       "functions": {
         "covered": 3,
@@ -4880,8 +4880,8 @@
     {
       "file": "src/main/pause_menu.c",
       "lines": {
-        "covered": 666,
-        "count": 679
+        "covered": 668,
+        "count": 681
       },
       "functions": {
         "covered": 19,
@@ -4899,8 +4899,8 @@
     {
       "file": "src/main/player.c",
       "lines": {
-        "covered": 957,
-        "count": 957
+        "covered": 958,
+        "count": 958
       },
       "functions": {
         "covered": 49,
@@ -4945,8 +4945,8 @@
         "count": 45
       },
       "regions": {
-        "covered": 408,
-        "count": 408
+        "covered": 410,
+        "count": 410
       },
       "branches": {
         "covered": 240,
@@ -4983,8 +4983,8 @@
         "count": 71
       },
       "regions": {
-        "covered": 862,
-        "count": 862
+        "covered": 872,
+        "count": 872
       },
       "branches": {
         "covered": 538,
@@ -5002,8 +5002,8 @@
         "count": 37
       },
       "regions": {
-        "covered": 474,
-        "count": 474
+        "covered": 477,
+        "count": 477
       },
       "branches": {
         "covered": 370,
@@ -5249,8 +5249,8 @@
         "count": 5
       },
       "regions": {
-        "covered": 17,
-        "count": 17
+        "covered": 18,
+        "count": 18
       },
       "branches": {
         "covered": 8,
@@ -6598,8 +6598,8 @@
         "count": 7
       },
       "regions": {
-        "covered": 96,
-        "count": 96
+        "covered": 97,
+        "count": 97
       },
       "branches": {
         "covered": 70,
@@ -6762,7 +6762,7 @@
       "file": "src/main/visuals/visual_17_web_piece.c",
       "lines": {
         "covered": 128,
-        "count": 131
+        "count": 135
       },
       "functions": {
         "covered": 6,
@@ -7103,8 +7103,8 @@
     {
       "file": "src/main/weapons/weapon_00_lemon.c",
       "lines": {
-        "covered": 96,
-        "count": 96
+        "covered": 97,
+        "count": 97
       },
       "functions": {
         "covered": 8,
@@ -7141,8 +7141,8 @@
     {
       "file": "src/main/weapons/weapon_02_frost_tower.c",
       "lines": {
-        "covered": 386,
-        "count": 386
+        "covered": 387,
+        "count": 387
       },
       "functions": {
         "covered": 21,
@@ -7168,8 +7168,8 @@
         "count": 9
       },
       "regions": {
-        "covered": 101,
-        "count": 101
+        "covered": 102,
+        "count": 102
       },
       "branches": {
         "covered": 70,
@@ -7274,8 +7274,8 @@
     {
       "file": "src/main/weapons/weapon_09_charge_shot.c",
       "lines": {
-        "covered": 39,
-        "count": 39
+        "covered": 40,
+        "count": 40
       },
       "functions": {
         "covered": 4,
@@ -7825,8 +7825,8 @@
     }
   ],
   "unit_tests": {
-    "passed": 24138,
-    "binary_sha256": "94c98bb4ffb648c6688c41a9289c7937b41c4ab813306b5ac245a8ddef835fc5"
+    "passed": 24139,
+    "binary_sha256": "16aed87bd4406a21f07f57628eb6b89d4c151497085e58d8dc0e0e947d42285a"
   },
   "source_files": {
     "movies": [
@@ -8099,16 +8099,16 @@
       {
         "file": "src/main/1E1BC.c",
         "lines": {
-          "covered": 324,
-          "count": 342
+          "covered": 326,
+          "count": 344
         },
         "functions": {
           "covered": 7,
           "count": 7
         },
         "regions": {
-          "covered": 212,
-          "count": 224
+          "covered": 213,
+          "count": 225
         },
         "branches": {
           "covered": 158,
@@ -8316,8 +8316,8 @@
           "count": 11
         },
         "regions": {
-          "covered": 81,
-          "count": 83
+          "covered": 84,
+          "count": 86
         },
         "branches": {
           "covered": 36,
@@ -8403,8 +8403,8 @@
       {
         "file": "src/main/charge_glow.c",
         "lines": {
-          "covered": 26,
-          "count": 26
+          "covered": 27,
+          "count": 27
         },
         "functions": {
           "covered": 3,
@@ -9391,8 +9391,8 @@
       {
         "file": "src/main/items/item_00_breakable_wall.c",
         "lines": {
-          "covered": 36,
-          "count": 38
+          "covered": 37,
+          "count": 39
         },
         "functions": {
           "covered": 4,
@@ -9410,16 +9410,16 @@
       {
         "file": "src/main/items/item_01_stage_block.c",
         "lines": {
-          "covered": 218,
-          "count": 219
+          "covered": 219,
+          "count": 220
         },
         "functions": {
           "covered": 9,
           "count": 9
         },
         "regions": {
-          "covered": 144,
-          "count": 145
+          "covered": 147,
+          "count": 148
         },
         "branches": {
           "covered": 125,
@@ -9551,8 +9551,8 @@
           "count": 11
         },
         "regions": {
-          "covered": 96,
-          "count": 99
+          "covered": 97,
+          "count": 100
         },
         "branches": {
           "covered": 62,
@@ -9600,16 +9600,16 @@
       {
         "file": "src/main/items/item_11_teleporter.c",
         "lines": {
-          "covered": 132,
-          "count": 141
+          "covered": 133,
+          "count": 142
         },
         "functions": {
           "covered": 12,
           "count": 13
         },
         "regions": {
-          "covered": 47,
-          "count": 52
+          "covered": 48,
+          "count": 53
         },
         "branches": {
           "covered": 17,
@@ -9809,16 +9809,16 @@
       {
         "file": "src/main/items/item_22_layout_gate.c",
         "lines": {
-          "covered": 133,
-          "count": 150
+          "covered": 134,
+          "count": 151
         },
         "functions": {
           "covered": 10,
           "count": 11
         },
         "regions": {
-          "covered": 48,
-          "count": 57
+          "covered": 49,
+          "count": 59
         },
         "branches": {
           "covered": 30,
@@ -10236,7 +10236,7 @@
         },
         "regions": {
           "covered": 303,
-          "count": 402
+          "count": 403
         },
         "branches": {
           "covered": 149,
@@ -10425,8 +10425,8 @@
           "count": 55
         },
         "regions": {
-          "covered": 460,
-          "count": 489
+          "covered": 461,
+          "count": 490
         },
         "branches": {
           "covered": 262,
@@ -10710,8 +10710,8 @@
           "count": 25
         },
         "regions": {
-          "covered": 252,
-          "count": 304
+          "covered": 253,
+          "count": 305
         },
         "branches": {
           "covered": 134,
@@ -10900,8 +10900,8 @@
           "count": 57
         },
         "regions": {
-          "covered": 434,
-          "count": 492
+          "covered": 443,
+          "count": 501
         },
         "branches": {
           "covered": 270,
@@ -10976,8 +10976,8 @@
           "count": 7
         },
         "regions": {
-          "covered": 46,
-          "count": 48
+          "covered": 47,
+          "count": 49
         },
         "branches": {
           "covered": 25,
@@ -11109,8 +11109,8 @@
           "count": 58
         },
         "regions": {
-          "covered": 622,
-          "count": 671
+          "covered": 623,
+          "count": 672
         },
         "branches": {
           "covered": 327,
@@ -11147,8 +11147,8 @@
           "count": 56
         },
         "regions": {
-          "covered": 442,
-          "count": 470
+          "covered": 443,
+          "count": 471
         },
         "branches": {
           "covered": 265,
@@ -11166,8 +11166,8 @@
           "count": 67
         },
         "regions": {
-          "covered": 379,
-          "count": 443
+          "covered": 380,
+          "count": 444
         },
         "branches": {
           "covered": 186,
@@ -11223,8 +11223,8 @@
           "count": 95
         },
         "regions": {
-          "covered": 527,
-          "count": 748
+          "covered": 528,
+          "count": 749
         },
         "branches": {
           "covered": 225,
@@ -11242,8 +11242,8 @@
           "count": 64
         },
         "regions": {
-          "covered": 552,
-          "count": 679
+          "covered": 553,
+          "count": 680
         },
         "branches": {
           "covered": 269,
@@ -11299,8 +11299,8 @@
           "count": 45
         },
         "regions": {
-          "covered": 270,
-          "count": 299
+          "covered": 271,
+          "count": 300
         },
         "branches": {
           "covered": 135,
@@ -11318,8 +11318,8 @@
           "count": 70
         },
         "regions": {
-          "covered": 514,
-          "count": 598
+          "covered": 515,
+          "count": 599
         },
         "branches": {
           "covered": 262,
@@ -11337,8 +11337,8 @@
           "count": 43
         },
         "regions": {
-          "covered": 361,
-          "count": 369
+          "covered": 362,
+          "count": 370
         },
         "branches": {
           "covered": 194,
@@ -11375,8 +11375,8 @@
           "count": 76
         },
         "regions": {
-          "covered": 573,
-          "count": 607
+          "covered": 575,
+          "count": 609
         },
         "branches": {
           "covered": 284,
@@ -11394,8 +11394,8 @@
           "count": 85
         },
         "regions": {
-          "covered": 571,
-          "count": 597
+          "covered": 572,
+          "count": 598
         },
         "branches": {
           "covered": 255,
@@ -11470,8 +11470,8 @@
           "count": 47
         },
         "regions": {
-          "covered": 261,
-          "count": 330
+          "covered": 262,
+          "count": 331
         },
         "branches": {
           "covered": 123,
@@ -11489,8 +11489,8 @@
           "count": 68
         },
         "regions": {
-          "covered": 361,
-          "count": 466
+          "covered": 363,
+          "count": 468
         },
         "branches": {
           "covered": 178,
@@ -11508,8 +11508,8 @@
           "count": 45
         },
         "regions": {
-          "covered": 387,
-          "count": 419
+          "covered": 388,
+          "count": 420
         },
         "branches": {
           "covered": 210,
@@ -11538,16 +11538,16 @@
       {
         "file": "src/main/mech.c",
         "lines": {
-          "covered": 1112,
-          "count": 1475
+          "covered": 1113,
+          "count": 1476
         },
         "functions": {
           "covered": 48,
           "count": 58
         },
         "regions": {
-          "covered": 828,
-          "count": 1148
+          "covered": 829,
+          "count": 1149
         },
         "branches": {
           "covered": 419,
@@ -11786,7 +11786,7 @@
         "file": "src/main/misc/misc_10_briefing_character.c",
         "lines": {
           "covered": 46,
-          "count": 48
+          "count": 49
         },
         "functions": {
           "covered": 3,
@@ -11880,8 +11880,8 @@
       {
         "file": "src/main/misc/misc_15_vent.c",
         "lines": {
-          "covered": 36,
-          "count": 36
+          "covered": 38,
+          "count": 38
         },
         "functions": {
           "covered": 3,
@@ -12678,8 +12678,8 @@
       {
         "file": "src/main/pause_menu.c",
         "lines": {
-          "covered": 355,
-          "count": 679
+          "covered": 357,
+          "count": 681
         },
         "functions": {
           "covered": 15,
@@ -12697,8 +12697,8 @@
       {
         "file": "src/main/player.c",
         "lines": {
-          "covered": 864,
-          "count": 957
+          "covered": 865,
+          "count": 958
         },
         "functions": {
           "covered": 48,
@@ -12743,8 +12743,8 @@
           "count": 45
         },
         "regions": {
-          "covered": 391,
-          "count": 408
+          "covered": 393,
+          "count": 410
         },
         "branches": {
           "covered": 213,
@@ -12781,8 +12781,8 @@
           "count": 71
         },
         "regions": {
-          "covered": 750,
-          "count": 862
+          "covered": 757,
+          "count": 872
         },
         "branches": {
           "covered": 410,
@@ -12800,8 +12800,8 @@
           "count": 37
         },
         "regions": {
-          "covered": 414,
-          "count": 474
+          "covered": 417,
+          "count": 477
         },
         "branches": {
           "covered": 295,
@@ -13048,7 +13048,7 @@
         },
         "regions": {
           "covered": 0,
-          "count": 17
+          "count": 18
         },
         "branches": {
           "covered": 0,
@@ -14396,8 +14396,8 @@
           "count": 7
         },
         "regions": {
-          "covered": 82,
-          "count": 96
+          "covered": 83,
+          "count": 97
         },
         "branches": {
           "covered": 57,
@@ -14560,7 +14560,7 @@
         "file": "src/main/visuals/visual_17_web_piece.c",
         "lines": {
           "covered": 122,
-          "count": 131
+          "count": 135
         },
         "functions": {
           "covered": 6,
@@ -14901,8 +14901,8 @@
       {
         "file": "src/main/weapons/weapon_00_lemon.c",
         "lines": {
-          "covered": 96,
-          "count": 96
+          "covered": 97,
+          "count": 97
         },
         "functions": {
           "covered": 8,
@@ -14939,8 +14939,8 @@
       {
         "file": "src/main/weapons/weapon_02_frost_tower.c",
         "lines": {
-          "covered": 366,
-          "count": 386
+          "covered": 367,
+          "count": 387
         },
         "functions": {
           "covered": 21,
@@ -14966,8 +14966,8 @@
           "count": 9
         },
         "regions": {
-          "covered": 91,
-          "count": 101
+          "covered": 92,
+          "count": 102
         },
         "branches": {
           "covered": 60,
@@ -15072,8 +15072,8 @@
       {
         "file": "src/main/weapons/weapon_09_charge_shot.c",
         "lines": {
-          "covered": 39,
-          "count": 39
+          "covered": 40,
+          "count": 40
         },
         "functions": {
           "covered": 4,
@@ -15568,16 +15568,16 @@
       {
         "file": "src/main/1E1BC.c",
         "lines": {
-          "covered": 337,
-          "count": 342
+          "covered": 339,
+          "count": 344
         },
         "functions": {
           "covered": 7,
           "count": 7
         },
         "regions": {
-          "covered": 222,
-          "count": 224
+          "covered": 223,
+          "count": 225
         },
         "branches": {
           "covered": 171,
@@ -15785,8 +15785,8 @@
           "count": 11
         },
         "regions": {
-          "covered": 81,
-          "count": 83
+          "covered": 84,
+          "count": 86
         },
         "branches": {
           "covered": 37,
@@ -15872,8 +15872,8 @@
       {
         "file": "src/main/charge_glow.c",
         "lines": {
-          "covered": 26,
-          "count": 26
+          "covered": 27,
+          "count": 27
         },
         "functions": {
           "covered": 3,
@@ -16834,7 +16834,7 @@
           "count": 185
         },
         "branches": {
-          "covered": 132,
+          "covered": 133,
           "count": 138
         }
       },
@@ -16861,7 +16861,7 @@
         "file": "src/main/items/item_00_breakable_wall.c",
         "lines": {
           "covered": 19,
-          "count": 38
+          "count": 39
         },
         "functions": {
           "covered": 3,
@@ -16879,16 +16879,16 @@
       {
         "file": "src/main/items/item_01_stage_block.c",
         "lines": {
-          "covered": 219,
-          "count": 219
+          "covered": 220,
+          "count": 220
         },
         "functions": {
           "covered": 9,
           "count": 9
         },
         "regions": {
-          "covered": 145,
-          "count": 145
+          "covered": 148,
+          "count": 148
         },
         "branches": {
           "covered": 129,
@@ -17020,8 +17020,8 @@
           "count": 11
         },
         "regions": {
-          "covered": 96,
-          "count": 99
+          "covered": 97,
+          "count": 100
         },
         "branches": {
           "covered": 64,
@@ -17069,16 +17069,16 @@
       {
         "file": "src/main/items/item_11_teleporter.c",
         "lines": {
-          "covered": 129,
-          "count": 141
+          "covered": 130,
+          "count": 142
         },
         "functions": {
           "covered": 10,
           "count": 13
         },
         "regions": {
-          "covered": 48,
-          "count": 52
+          "covered": 49,
+          "count": 53
         },
         "branches": {
           "covered": 22,
@@ -17279,15 +17279,15 @@
         "file": "src/main/items/item_22_layout_gate.c",
         "lines": {
           "covered": 117,
-          "count": 150
+          "count": 151
         },
         "functions": {
           "covered": 7,
           "count": 11
         },
         "regions": {
-          "covered": 47,
-          "count": 57
+          "covered": 49,
+          "count": 59
         },
         "branches": {
           "covered": 39,
@@ -17704,8 +17704,8 @@
           "count": 47
         },
         "regions": {
-          "covered": 402,
-          "count": 402
+          "covered": 403,
+          "count": 403
         },
         "branches": {
           "covered": 226,
@@ -17894,8 +17894,8 @@
           "count": 55
         },
         "regions": {
-          "covered": 487,
-          "count": 489
+          "covered": 488,
+          "count": 490
         },
         "branches": {
           "covered": 296,
@@ -18179,8 +18179,8 @@
           "count": 25
         },
         "regions": {
-          "covered": 304,
-          "count": 304
+          "covered": 305,
+          "count": 305
         },
         "branches": {
           "covered": 182,
@@ -18369,8 +18369,8 @@
           "count": 57
         },
         "regions": {
-          "covered": 491,
-          "count": 492
+          "covered": 500,
+          "count": 501
         },
         "branches": {
           "covered": 318,
@@ -18445,8 +18445,8 @@
           "count": 7
         },
         "regions": {
-          "covered": 48,
-          "count": 48
+          "covered": 49,
+          "count": 49
         },
         "branches": {
           "covered": 28,
@@ -18578,8 +18578,8 @@
           "count": 58
         },
         "regions": {
-          "covered": 667,
-          "count": 671
+          "covered": 668,
+          "count": 672
         },
         "branches": {
           "covered": 385,
@@ -18616,8 +18616,8 @@
           "count": 56
         },
         "regions": {
-          "covered": 469,
-          "count": 470
+          "covered": 470,
+          "count": 471
         },
         "branches": {
           "covered": 301,
@@ -18635,8 +18635,8 @@
           "count": 67
         },
         "regions": {
-          "covered": 442,
-          "count": 443
+          "covered": 443,
+          "count": 444
         },
         "branches": {
           "covered": 244,
@@ -18692,8 +18692,8 @@
           "count": 95
         },
         "regions": {
-          "covered": 744,
-          "count": 748
+          "covered": 745,
+          "count": 749
         },
         "branches": {
           "covered": 390,
@@ -18711,8 +18711,8 @@
           "count": 64
         },
         "regions": {
-          "covered": 670,
-          "count": 679
+          "covered": 671,
+          "count": 680
         },
         "branches": {
           "covered": 371,
@@ -18768,8 +18768,8 @@
           "count": 45
         },
         "regions": {
-          "covered": 298,
-          "count": 299
+          "covered": 299,
+          "count": 300
         },
         "branches": {
           "covered": 162,
@@ -18787,8 +18787,8 @@
           "count": 70
         },
         "regions": {
-          "covered": 572,
-          "count": 598
+          "covered": 573,
+          "count": 599
         },
         "branches": {
           "covered": 315,
@@ -18806,8 +18806,8 @@
           "count": 43
         },
         "regions": {
-          "covered": 366,
-          "count": 369
+          "covered": 367,
+          "count": 370
         },
         "branches": {
           "covered": 208,
@@ -18844,8 +18844,8 @@
           "count": 76
         },
         "regions": {
-          "covered": 607,
-          "count": 607
+          "covered": 609,
+          "count": 609
         },
         "branches": {
           "covered": 337,
@@ -18863,8 +18863,8 @@
           "count": 85
         },
         "regions": {
-          "covered": 597,
-          "count": 597
+          "covered": 598,
+          "count": 598
         },
         "branches": {
           "covered": 297,
@@ -18939,8 +18939,8 @@
           "count": 47
         },
         "regions": {
-          "covered": 329,
-          "count": 330
+          "covered": 330,
+          "count": 331
         },
         "branches": {
           "covered": 164,
@@ -18958,8 +18958,8 @@
           "count": 68
         },
         "regions": {
-          "covered": 463,
-          "count": 466
+          "covered": 465,
+          "count": 468
         },
         "branches": {
           "covered": 266,
@@ -18977,8 +18977,8 @@
           "count": 45
         },
         "regions": {
-          "covered": 419,
-          "count": 419
+          "covered": 420,
+          "count": 420
         },
         "branches": {
           "covered": 258,
@@ -19007,16 +19007,16 @@
       {
         "file": "src/main/mech.c",
         "lines": {
-          "covered": 1463,
-          "count": 1475
+          "covered": 1464,
+          "count": 1476
         },
         "functions": {
           "covered": 56,
           "count": 58
         },
         "regions": {
-          "covered": 1146,
-          "count": 1148
+          "covered": 1147,
+          "count": 1149
         },
         "branches": {
           "covered": 627,
@@ -19254,8 +19254,8 @@
       {
         "file": "src/main/misc/misc_10_briefing_character.c",
         "lines": {
-          "covered": 48,
-          "count": 48
+          "covered": 49,
+          "count": 49
         },
         "functions": {
           "covered": 3,
@@ -19349,8 +19349,8 @@
       {
         "file": "src/main/misc/misc_15_vent.c",
         "lines": {
-          "covered": 36,
-          "count": 36
+          "covered": 38,
+          "count": 38
         },
         "functions": {
           "covered": 3,
@@ -20148,7 +20148,7 @@
         "file": "src/main/pause_menu.c",
         "lines": {
           "covered": 645,
-          "count": 679
+          "count": 681
         },
         "functions": {
           "covered": 14,
@@ -20166,8 +20166,8 @@
       {
         "file": "src/main/player.c",
         "lines": {
-          "covered": 954,
-          "count": 957
+          "covered": 955,
+          "count": 958
         },
         "functions": {
           "covered": 48,
@@ -20212,8 +20212,8 @@
           "count": 45
         },
         "regions": {
-          "covered": 407,
-          "count": 408
+          "covered": 409,
+          "count": 410
         },
         "branches": {
           "covered": 240,
@@ -20250,8 +20250,8 @@
           "count": 71
         },
         "regions": {
-          "covered": 862,
-          "count": 862
+          "covered": 872,
+          "count": 872
         },
         "branches": {
           "covered": 538,
@@ -20269,8 +20269,8 @@
           "count": 37
         },
         "regions": {
-          "covered": 474,
-          "count": 474
+          "covered": 477,
+          "count": 477
         },
         "branches": {
           "covered": 370,
@@ -20516,8 +20516,8 @@
           "count": 5
         },
         "regions": {
-          "covered": 17,
-          "count": 17
+          "covered": 18,
+          "count": 18
         },
         "branches": {
           "covered": 8,
@@ -21865,8 +21865,8 @@
           "count": 7
         },
         "regions": {
-          "covered": 93,
-          "count": 96
+          "covered": 94,
+          "count": 97
         },
         "branches": {
           "covered": 70,
@@ -22029,7 +22029,7 @@
         "file": "src/main/visuals/visual_17_web_piece.c",
         "lines": {
           "covered": 125,
-          "count": 131
+          "count": 135
         },
         "functions": {
           "covered": 5,
@@ -22370,8 +22370,8 @@
       {
         "file": "src/main/weapons/weapon_00_lemon.c",
         "lines": {
-          "covered": 96,
-          "count": 96
+          "covered": 97,
+          "count": 97
         },
         "functions": {
           "covered": 8,
@@ -22408,8 +22408,8 @@
       {
         "file": "src/main/weapons/weapon_02_frost_tower.c",
         "lines": {
-          "covered": 386,
-          "count": 386
+          "covered": 387,
+          "count": 387
         },
         "functions": {
           "covered": 21,
@@ -22435,8 +22435,8 @@
           "count": 9
         },
         "regions": {
-          "covered": 101,
-          "count": 101
+          "covered": 102,
+          "count": 102
         },
         "branches": {
           "covered": 70,
@@ -22541,8 +22541,8 @@
       {
         "file": "src/main/weapons/weapon_09_charge_shot.c",
         "lines": {
-          "covered": 34,
-          "count": 39
+          "covered": 35,
+          "count": 40
         },
         "functions": {
           "covered": 3,
@@ -22771,16 +22771,16 @@
   "sources": {
     "movies": {
       "lines": {
-        "covered": 66133,
-        "count": 83742
+        "covered": 66149,
+        "count": 83763
       },
       "functions": {
         "covered": 4142,
         "count": 5042
       },
       "regions": {
-        "covered": 35021,
-        "count": 44393
+        "covered": 35073,
+        "count": 44451
       },
       "branches": {
         "covered": 18950,
@@ -22789,37 +22789,37 @@
     },
     "unit_tests": {
       "lines": {
-        "covered": 79790,
-        "count": 83742
+        "covered": 79803,
+        "count": 83763
       },
       "functions": {
         "covered": 4477,
         "count": 5042
       },
       "regions": {
-        "covered": 43071,
-        "count": 44393
+        "covered": 43129,
+        "count": 44451
       },
       "branches": {
-        "covered": 25901,
+        "covered": 25902,
         "count": 26364
       }
     },
     "combined": {
       "lines": {
-        "covered": 82238,
-        "count": 83742
+        "covered": 82255,
+        "count": 83763
       },
       "functions": {
         "covered": 4870,
         "count": 5042
       },
       "regions": {
-        "covered": 43810,
-        "count": 44393
+        "covered": 43868,
+        "count": 44451
       },
       "branches": {
-        "covered": 25953,
+        "covered": 25954,
         "count": 26364
       }
     }
