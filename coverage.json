@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "created": "2026-12-07T18:42:17.108517+00:00",
-  "revision": "bc0dbde148ef30995a5dbfa47836e859a0a509bc",
-  "binary_sha256": "9c25a1740344a16bb00877e060e1883b964d7f15d22dfa96d2c0d1ea4a722654",
+  "created": "2026-12-09T05:21:42.248886+00:00",
+  "revision": "3e970f1279c2459045681194945d1b7840b60e9a",
+  "binary_sha256": "51b3f7b3e856644c01084a771bc8420ab5ecc8527d15b370d7bf985422c42a57",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/47892047566",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/48234473756",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
@@ -7826,7 +7826,7 @@
   ],
   "unit_tests": {
     "passed": 24139,
-    "binary_sha256": "0836a2d33ce21cc08eab05d6cc7d57e0dc6075a1946318f9cc75205914b4c071"
+    "binary_sha256": "2c9bb6113af76897263b4c11aa23d9cd36add3ee8280281054bf10a0b6830e50"
   },
   "source_files": {
     "movies": [
@@ -10182,7 +10182,7 @@
           "count": 364
         },
         "branches": {
-          "covered": 140,
+          "covered": 141,
           "count": 222
         }
       },
@@ -22783,7 +22783,7 @@
         "count": 44451
       },
       "branches": {
-        "covered": 18949,
+        "covered": 18950,
         "count": 26364
       }
     },
