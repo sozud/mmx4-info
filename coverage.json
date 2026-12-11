@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "created": "2026-12-11T22:51:38.251159+00:00",
-  "revision": "bea7d95e3d6f6eabdc74afb1f3cbf7a51c004ff6",
-  "binary_sha256": "efa4229ad407663091f0c6b228df59140cc0477b81f2f72b80a47d091f181f31",
+  "created": "2026-12-11T23:15:38.990472+00:00",
+  "revision": "48c6596e5e672511914afe5011241fe7dca56117",
+  "binary_sha256": "12a3d975ab6951288bd0541c409d413733ec068613fe308a9d0f13ffa62f510e",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/48891570772",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/48895009657",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
@@ -23,12 +23,12 @@
       "count": 5042
     },
     "regions": {
-      "covered": 43884,
-      "count": 44469
+      "covered": 43887,
+      "count": 44472
     },
     "branches": {
-      "covered": 25957,
-      "count": 26370
+      "covered": 25959,
+      "count": 26372
     }
   },
   "files": [
@@ -328,12 +328,12 @@
         "count": 16
       },
       "regions": {
-        "covered": 328,
-        "count": 331
+        "covered": 331,
+        "count": 334
       },
       "branches": {
-        "covered": 261,
-        "count": 262
+        "covered": 263,
+        "count": 264
       }
     },
     {
@@ -7825,8 +7825,8 @@
     }
   ],
   "unit_tests": {
-    "passed": 24139,
-    "binary_sha256": "685ad426370ec44e8ae71a602dbb88c2013f3b5ccdd2e37f21bdc996584a951b"
+    "passed": 24140,
+    "binary_sha256": "0f86ea6020ab2ca548241a274380542fbb4f3ba30da538b3380879df8d33c151"
   },
   "source_files": {
     "movies": [
@@ -8126,12 +8126,12 @@
           "count": 16
         },
         "regions": {
-          "covered": 194,
-          "count": 331
+          "covered": 197,
+          "count": 334
         },
         "branches": {
-          "covered": 128,
-          "count": 262
+          "covered": 129,
+          "count": 264
         }
       },
       {
@@ -15595,12 +15595,12 @@
           "count": 16
         },
         "regions": {
-          "covered": 327,
-          "count": 331
+          "covered": 330,
+          "count": 334
         },
         "branches": {
-          "covered": 261,
-          "count": 262
+          "covered": 263,
+          "count": 264
         }
       },
       {
@@ -22779,12 +22779,12 @@
         "count": 5042
       },
       "regions": {
-        "covered": 35081,
-        "count": 44469
+        "covered": 35084,
+        "count": 44472
       },
       "branches": {
-        "covered": 18952,
-        "count": 26370
+        "covered": 18953,
+        "count": 26372
       }
     },
     "unit_tests": {
@@ -22797,12 +22797,12 @@
         "count": 5042
       },
       "regions": {
-        "covered": 43141,
-        "count": 44469
+        "covered": 43144,
+        "count": 44472
       },
       "branches": {
-        "covered": 25904,
-        "count": 26370
+        "covered": 25906,
+        "count": 26372
       }
     },
     "combined": {
@@ -22815,12 +22815,12 @@
         "count": 5042
       },
       "regions": {
-        "covered": 43884,
-        "count": 44469
+        "covered": 43887,
+        "count": 44472
       },
       "branches": {
-        "covered": 25957,
-        "count": 26370
+        "covered": 25959,
+        "count": 26372
       }
     }
   }
