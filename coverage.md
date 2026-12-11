@@ -1,14 +1,14 @@
 # Code coverage
 
-Revision: `cfc2c384826b2ef53410251cfd401b33c9e75cc0`. Movies passed: **46/46**. Unit test cases passed: **24139**.
+Revision: `bea7d95e3d6f6eabdc74afb1f3cbf7a51c004ff6`. Movies passed: **46/46**. Unit test cases passed: **24139**.
 
-[CI run and detailed coverage artifacts](https://github.com/sozud/mmx4/actions/runs/48887968189)
+[CI run and detailed coverage artifacts](https://github.com/sozud/mmx4/actions/runs/48891570772)
 
 | Metric | Movies | Unit tests | Total |
 | --- | --- | --- | --- |
 | Lines | 66158/83779 (78.97%) | 79812/83779 (95.26%) | 82267/83779 (98.20%) |
 | Functions | 4142/5042 (82.15%) | 4477/5042 (88.79%) | 4870/5042 (96.59%) |
-| Regions | 35077/44459 (78.90%) | 43133/44459 (97.02%) | 43874/44459 (98.68%) |
+| Regions | 35081/44469 (78.89%) | 43141/44469 (97.01%) | 43884/44469 (98.68%) |
 | Branches | 18952/26370 (71.87%) | 25904/26370 (98.23%) | 25957/26370 (98.43%) |
 
 ## Files
@@ -270,7 +270,7 @@ Revision: `cfc2c384826b2ef53410251cfd401b33c9e75cc0`. Movies passed: **46/46**. 
 | `src/main/object_update.c` | 182/210 (86.67%) | 210/210 (100.00%) | 210/210 (100.00%) | 15/15 (100.00%) | 281/281 (100.00%) | 128/132 (96.97%) |
 | `src/main/objects.c` | 477/554 (86.10%) | 552/554 (99.64%) | 552/554 (99.64%) | 29/30 (96.67%) | 323/324 (99.69%) | 200/200 (100.00%) |
 | `src/main/pause_bar_draw.c` | 153/153 (100.00%) | 153/153 (100.00%) | 153/153 (100.00%) | 5/5 (100.00%) | 118/118 (100.00%) | 70/70 (100.00%) |
-| `src/main/pause_menu.c` | 357/681 (52.42%) | 645/681 (94.71%) | 668/681 (98.09%) | 19/19 (100.00%) | 462/463 (99.78%) | 331/342 (96.78%) |
+| `src/main/pause_menu.c` | 357/681 (52.42%) | 645/681 (94.71%) | 668/681 (98.09%) | 19/19 (100.00%) | 472/473 (99.79%) | 331/342 (96.78%) |
 | `src/main/player.c` | 865/958 (90.29%) | 955/958 (99.69%) | 958/958 (100.00%) | 49/49 (100.00%) | 674/674 (100.00%) | 462/462 (100.00%) |
 | `src/main/player_check.c` | 477/509 (93.71%) | 507/509 (99.61%) | 507/509 (99.61%) | 25/26 (96.15%) | 366/367 (99.73%) | 248/248 (100.00%) |
 | `src/main/player_common.c` | 811/839 (96.66%) | 836/839 (99.64%) | 839/839 (100.00%) | 45/45 (100.00%) | 410/410 (100.00%) | 240/240 (100.00%) |
@@ -462,8 +462,8 @@ Revision: `cfc2c384826b2ef53410251cfd401b33c9e75cc0`. Movies passed: **46/46**. 
 
 ## Provenance
 
-- Generated: 2026-12-11T22:27:03.155416+00:00
-- Binary SHA-256: `84a1da844798daf2be6b0663cecff755822e9e6c6179fd03411795a38a676990`
+- Generated: 2026-12-11T22:51:38.251159+00:00
+- Binary SHA-256: `efa4229ad407663091f0c6b228df59140cc0477b81f2f72b80a47d091f181f31`
 - Manifest SHA-256: `09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d`
 - LLVM: `Ubuntu LLVM version 18.1.3`
 - Movie and sync-sidecar hashes: [coverage.json](coverage.json)
