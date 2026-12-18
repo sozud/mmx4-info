@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "created": "2026-12-15T18:29:51.661790+00:00",
-  "revision": "2110f0b40f04342075a1f90855f4cdd7bf03cfd2",
-  "binary_sha256": "bcdaeee7f3de31469b10ac0bea1fbae6dc8a59009a912c803d00d030379d12a1",
+  "created": "2026-12-18T15:56:28.642002+00:00",
+  "revision": "15f6abe16b24e0a554a6f56cb41b0a142e6433a4",
+  "binary_sha256": "3f39a23b4de062d4c31a67c8101716bed201d08a29a0703cc5c57a066101a585",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/49613732934",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/50330508297",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
   ],
   "totals": {
     "lines": {
-      "covered": 82308,
-      "count": 83932
+      "covered": 82336,
+      "count": 83960
     },
     "functions": {
-      "covered": 4870,
-      "count": 5044
+      "covered": 4872,
+      "count": 5046
     },
     "regions": {
-      "covered": 43928,
-      "count": 44544
+      "covered": 43964,
+      "count": 44580
     },
     "branches": {
-      "covered": 25974,
-      "count": 26408
+      "covered": 26002,
+      "count": 26436
     }
   },
   "files": [
@@ -130,20 +130,20 @@
     {
       "file": "src/main/128C4.c",
       "lines": {
-        "covered": 314,
-        "count": 314
+        "covered": 321,
+        "count": 321
       },
       "functions": {
-        "covered": 3,
-        "count": 3
+        "covered": 4,
+        "count": 4
       },
       "regions": {
-        "covered": 160,
-        "count": 160
+        "covered": 175,
+        "count": 175
       },
       "branches": {
-        "covered": 116,
-        "count": 116
+        "covered": 128,
+        "count": 128
       }
     },
     {
@@ -339,20 +339,20 @@
     {
       "file": "src/main/1FD10.c",
       "lines": {
-        "covered": 173,
-        "count": 194
+        "covered": 189,
+        "count": 210
       },
       "functions": {
-        "covered": 15,
-        "count": 17
+        "covered": 16,
+        "count": 18
       },
       "regions": {
-        "covered": 66,
-        "count": 70
+        "covered": 75,
+        "count": 79
       },
       "branches": {
-        "covered": 42,
-        "count": 42
+        "covered": 48,
+        "count": 48
       }
     },
     {
@@ -567,20 +567,20 @@
     {
       "file": "src/main/cd_music.c",
       "lines": {
-        "covered": 396,
-        "count": 402
+        "covered": 400,
+        "count": 406
       },
       "functions": {
         "covered": 20,
         "count": 20
       },
       "regions": {
-        "covered": 206,
-        "count": 210
+        "covered": 213,
+        "count": 217
       },
       "branches": {
-        "covered": 143,
-        "count": 156
+        "covered": 149,
+        "count": 162
       }
     },
     {
@@ -4888,12 +4888,12 @@
         "count": 19
       },
       "regions": {
-        "covered": 484,
-        "count": 485
+        "covered": 489,
+        "count": 490
       },
       "branches": {
-        "covered": 335,
-        "count": 346
+        "covered": 339,
+        "count": 350
       }
     },
     {
@@ -7483,8 +7483,8 @@
     {
       "file": "src/pc/placeholder.c",
       "lines": {
-        "covered": 939,
-        "count": 1247
+        "covered": 940,
+        "count": 1248
       },
       "functions": {
         "covered": 23,
@@ -7825,8 +7825,8 @@
     }
   ],
   "unit_tests": {
-    "passed": 24154,
-    "binary_sha256": "9e33774803ed8e697cdbd93b220c9a86834a54af92041be90834f8b302d2ab9f"
+    "passed": 24168,
+    "binary_sha256": "7045abbacae2eb2d88aecebc3000e5be9967dab6e5e53a8a072378747ed6d84a"
   },
   "source_files": {
     "movies": [
@@ -7928,20 +7928,20 @@
       {
         "file": "src/main/128C4.c",
         "lines": {
-          "covered": 291,
-          "count": 314
+          "covered": 295,
+          "count": 321
         },
         "functions": {
-          "covered": 1,
-          "count": 3
+          "covered": 2,
+          "count": 4
         },
         "regions": {
-          "covered": 152,
-          "count": 160
+          "covered": 162,
+          "count": 175
         },
         "branches": {
-          "covered": 93,
-          "count": 116
+          "covered": 96,
+          "count": 128
         }
       },
       {
@@ -8138,19 +8138,19 @@
         "file": "src/main/1FD10.c",
         "lines": {
           "covered": 10,
-          "count": 194
+          "count": 210
         },
         "functions": {
           "covered": 1,
-          "count": 17
+          "count": 18
         },
         "regions": {
           "covered": 1,
-          "count": 70
+          "count": 79
         },
         "branches": {
           "covered": 0,
-          "count": 42
+          "count": 48
         }
       },
       {
@@ -8365,20 +8365,20 @@
       {
         "file": "src/main/cd_music.c",
         "lines": {
-          "covered": 311,
-          "count": 402
+          "covered": 312,
+          "count": 406
         },
         "functions": {
           "covered": 16,
           "count": 20
         },
         "regions": {
-          "covered": 145,
-          "count": 210
+          "covered": 149,
+          "count": 217
         },
         "branches": {
-          "covered": 91,
-          "count": 156
+          "covered": 92,
+          "count": 162
         }
       },
       {
@@ -12686,12 +12686,12 @@
           "count": 19
         },
         "regions": {
-          "covered": 259,
-          "count": 485
+          "covered": 263,
+          "count": 490
         },
         "branches": {
-          "covered": 146,
-          "count": 346
+          "covered": 147,
+          "count": 350
         }
       },
       {
@@ -15281,8 +15281,8 @@
       {
         "file": "src/pc/placeholder.c",
         "lines": {
-          "covered": 726,
-          "count": 1247
+          "covered": 727,
+          "count": 1248
         },
         "functions": {
           "covered": 17,
@@ -15397,20 +15397,20 @@
       {
         "file": "src/main/128C4.c",
         "lines": {
-          "covered": 314,
-          "count": 314
+          "covered": 321,
+          "count": 321
         },
         "functions": {
-          "covered": 3,
-          "count": 3
+          "covered": 4,
+          "count": 4
         },
         "regions": {
-          "covered": 160,
-          "count": 160
+          "covered": 175,
+          "count": 175
         },
         "branches": {
-          "covered": 116,
-          "count": 116
+          "covered": 128,
+          "count": 128
         }
       },
       {
@@ -15606,20 +15606,20 @@
       {
         "file": "src/main/1FD10.c",
         "lines": {
-          "covered": 173,
-          "count": 194
+          "covered": 189,
+          "count": 210
         },
         "functions": {
-          "covered": 15,
-          "count": 17
+          "covered": 16,
+          "count": 18
         },
         "regions": {
-          "covered": 66,
-          "count": 70
+          "covered": 75,
+          "count": 79
         },
         "branches": {
-          "covered": 42,
-          "count": 42
+          "covered": 48,
+          "count": 48
         }
       },
       {
@@ -15834,20 +15834,20 @@
       {
         "file": "src/main/cd_music.c",
         "lines": {
-          "covered": 395,
-          "count": 402
+          "covered": 399,
+          "count": 406
         },
         "functions": {
           "covered": 20,
           "count": 20
         },
         "regions": {
-          "covered": 205,
-          "count": 210
+          "covered": 212,
+          "count": 217
         },
         "branches": {
-          "covered": 142,
-          "count": 156
+          "covered": 148,
+          "count": 162
         }
       },
       {
@@ -20155,12 +20155,12 @@
           "count": 19
         },
         "regions": {
-          "covered": 472,
-          "count": 485
+          "covered": 477,
+          "count": 490
         },
         "branches": {
-          "covered": 335,
-          "count": 346
+          "covered": 339,
+          "count": 350
         }
       },
       {
@@ -22750,8 +22750,8 @@
       {
         "file": "src/pc/placeholder.c",
         "lines": {
-          "covered": 900,
-          "count": 1247
+          "covered": 901,
+          "count": 1248
         },
         "functions": {
           "covered": 23,
@@ -22771,56 +22771,56 @@
   "sources": {
     "movies": {
       "lines": {
-        "covered": 66190,
-        "count": 83932
+        "covered": 66196,
+        "count": 83960
       },
       "functions": {
-        "covered": 4143,
-        "count": 5044
+        "covered": 4144,
+        "count": 5046
       },
       "regions": {
-        "covered": 35111,
-        "count": 44544
+        "covered": 35129,
+        "count": 44580
       },
       "branches": {
-        "covered": 18967,
-        "count": 26408
+        "covered": 18972,
+        "count": 26436
       }
     },
     "unit_tests": {
       "lines": {
-        "covered": 79853,
-        "count": 83932
+        "covered": 79881,
+        "count": 83960
       },
       "functions": {
-        "covered": 4477,
-        "count": 5044
+        "covered": 4479,
+        "count": 5046
       },
       "regions": {
-        "covered": 43185,
-        "count": 44544
+        "covered": 43221,
+        "count": 44580
       },
       "branches": {
-        "covered": 25921,
-        "count": 26408
+        "covered": 25949,
+        "count": 26436
       }
     },
     "combined": {
       "lines": {
-        "covered": 82308,
-        "count": 83932
+        "covered": 82336,
+        "count": 83960
       },
       "functions": {
-        "covered": 4870,
-        "count": 5044
+        "covered": 4872,
+        "count": 5046
       },
       "regions": {
-        "covered": 43928,
-        "count": 44544
+        "covered": 43964,
+        "count": 44580
       },
       "branches": {
-        "covered": 25974,
-        "count": 26408
+        "covered": 26002,
+        "count": 26436
       }
     }
   }
