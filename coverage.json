@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "created": "2026-12-18T16:23:02.885315+00:00",
-  "revision": "557829fa5ca602b424a8505c1399615fe9f287f8",
-  "binary_sha256": "98b6be3e275f5f8b0d6757f947feda144bdb52f2b9e30efa6a8d09a8315eeec9",
+  "created": "2026-12-20T12:52:16.674312+00:00",
+  "revision": "4041d6e514ed61d79625ff98a0da5b99d35c8411",
+  "binary_sha256": "9fc4fb17d0b114593ead0469cc7d2d0e3131c5dffc49e256d41f104b4e0927c3",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/50335595921",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/50626910280",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
@@ -23,8 +23,8 @@
       "count": 5046
     },
     "regions": {
-      "covered": 43967,
-      "count": 44590
+      "covered": 43966,
+      "count": 44589
     },
     "branches": {
       "covered": 26004,
@@ -4888,8 +4888,8 @@
         "count": 19
       },
       "regions": {
-        "covered": 489,
-        "count": 490
+        "covered": 488,
+        "count": 489
       },
       "branches": {
         "covered": 339,
@@ -7826,7 +7826,7 @@
   ],
   "unit_tests": {
     "passed": 24168,
-    "binary_sha256": "be72f6dff161164523739718742c82e3c50b1371059e36c2c3f6fa38e6e4613b"
+    "binary_sha256": "37955b94fe9b44072f586262c288f31489e62de5dda5942d8619ca7f806a98e2"
   },
   "source_files": {
     "movies": [
@@ -12686,8 +12686,8 @@
           "count": 19
         },
         "regions": {
-          "covered": 263,
-          "count": 490
+          "covered": 262,
+          "count": 489
         },
         "branches": {
           "covered": 147,
@@ -20155,8 +20155,8 @@
           "count": 19
         },
         "regions": {
-          "covered": 477,
-          "count": 490
+          "covered": 476,
+          "count": 489
         },
         "branches": {
           "covered": 339,
@@ -22779,8 +22779,8 @@
         "count": 5046
       },
       "regions": {
-        "covered": 35132,
-        "count": 44590
+        "covered": 35131,
+        "count": 44589
       },
       "branches": {
         "covered": 18974,
@@ -22797,8 +22797,8 @@
         "count": 5046
       },
       "regions": {
-        "covered": 43224,
-        "count": 44590
+        "covered": 43223,
+        "count": 44589
       },
       "branches": {
         "covered": 25951,
@@ -22815,8 +22815,8 @@
         "count": 5046
       },
       "regions": {
-        "covered": 43967,
-        "count": 44590
+        "covered": 43966,
+        "count": 44589
       },
       "branches": {
         "covered": 26004,
