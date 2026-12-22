@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "created": "2026-12-20T12:52:16.674312+00:00",
-  "revision": "4041d6e514ed61d79625ff98a0da5b99d35c8411",
-  "binary_sha256": "9fc4fb17d0b114593ead0469cc7d2d0e3131c5dffc49e256d41f104b4e0927c3",
+  "created": "2026-12-22T15:54:04.013932+00:00",
+  "revision": "46c8cc2f5149afc28f887377ac2f78636753e1eb",
+  "binary_sha256": "f4f404ef4e1311eaebaf9a959d5a19cc1b1fb1fe9a41d0f5797f9c0977d17771",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/50626910280",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/51099908720",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
   ],
   "totals": {
     "lines": {
-      "covered": 82342,
-      "count": 83977
+      "covered": 82353,
+      "count": 83989
     },
     "functions": {
       "covered": 4872,
       "count": 5046
     },
     "regions": {
-      "covered": 43966,
-      "count": 44589
+      "covered": 43978,
+      "count": 44604
     },
     "branches": {
-      "covered": 26004,
-      "count": 26444
+      "covered": 26010,
+      "count": 26456
     }
   },
   "files": [
@@ -1563,12 +1563,12 @@
         "count": 30
       },
       "regions": {
-        "covered": 182,
-        "count": 195
+        "covered": 184,
+        "count": 197
       },
       "branches": {
-        "covered": 135,
-        "count": 144
+        "covered": 136,
+        "count": 146
       }
     },
     {
@@ -4793,12 +4793,12 @@
         "count": 16
       },
       "regions": {
-        "covered": 34,
-        "count": 139
+        "covered": 36,
+        "count": 143
       },
       "branches": {
         "covered": 22,
-        "count": 90
+        "count": 94
       }
     },
     {
@@ -4880,20 +4880,20 @@
     {
       "file": "src/main/pause_menu.c",
       "lines": {
-        "covered": 673,
-        "count": 686
+        "covered": 676,
+        "count": 690
       },
       "functions": {
         "covered": 19,
         "count": 19
       },
       "regions": {
-        "covered": 488,
-        "count": 489
+        "covered": 490,
+        "count": 492
       },
       "branches": {
-        "covered": 339,
-        "count": 350
+        "covered": 340,
+        "count": 352
       }
     },
     {
@@ -4918,20 +4918,20 @@
     {
       "file": "src/main/player_check.c",
       "lines": {
-        "covered": 507,
-        "count": 509
+        "covered": 511,
+        "count": 513
       },
       "functions": {
         "covered": 25,
         "count": 26
       },
       "regions": {
-        "covered": 366,
-        "count": 367
+        "covered": 369,
+        "count": 370
       },
       "branches": {
-        "covered": 248,
-        "count": 248
+        "covered": 250,
+        "count": 250
       }
     },
     {
@@ -4994,20 +4994,20 @@
     {
       "file": "src/main/player_weapon.c",
       "lines": {
-        "covered": 685,
-        "count": 685
+        "covered": 689,
+        "count": 689
       },
       "functions": {
         "covered": 37,
         "count": 37
       },
       "regions": {
-        "covered": 472,
-        "count": 472
+        "covered": 475,
+        "count": 475
       },
       "branches": {
-        "covered": 368,
-        "count": 368
+        "covered": 370,
+        "count": 370
       }
     },
     {
@@ -7825,8 +7825,8 @@
     }
   ],
   "unit_tests": {
-    "passed": 24168,
-    "binary_sha256": "37955b94fe9b44072f586262c288f31489e62de5dda5942d8619ca7f806a98e2"
+    "passed": 24170,
+    "binary_sha256": "068cbd8518453fe74848ae1f149a634e35f5485053592ecd12b1dcd4b1da82ba"
   },
   "source_files": {
     "movies": [
@@ -9362,11 +9362,11 @@
         },
         "regions": {
           "covered": 49,
-          "count": 195
+          "count": 197
         },
         "branches": {
           "covered": 29,
-          "count": 144
+          "count": 146
         }
       },
       {
@@ -12591,12 +12591,12 @@
           "count": 16
         },
         "regions": {
-          "covered": 6,
-          "count": 139
+          "covered": 8,
+          "count": 143
         },
         "branches": {
           "covered": 2,
-          "count": 90
+          "count": 94
         }
       },
       {
@@ -12679,7 +12679,7 @@
         "file": "src/main/pause_menu.c",
         "lines": {
           "covered": 359,
-          "count": 686
+          "count": 690
         },
         "functions": {
           "covered": 15,
@@ -12687,11 +12687,11 @@
         },
         "regions": {
           "covered": 262,
-          "count": 489
+          "count": 492
         },
         "branches": {
           "covered": 147,
-          "count": 350
+          "count": 352
         }
       },
       {
@@ -12716,20 +12716,20 @@
       {
         "file": "src/main/player_check.c",
         "lines": {
-          "covered": 477,
-          "count": 509
+          "covered": 480,
+          "count": 513
         },
         "functions": {
           "covered": 25,
           "count": 26
         },
         "regions": {
-          "covered": 353,
-          "count": 367
+          "covered": 355,
+          "count": 370
         },
         "branches": {
-          "covered": 227,
-          "count": 248
+          "covered": 228,
+          "count": 250
         }
       },
       {
@@ -12792,20 +12792,20 @@
       {
         "file": "src/main/player_weapon.c",
         "lines": {
-          "covered": 588,
-          "count": 685
+          "covered": 591,
+          "count": 689
         },
         "functions": {
           "covered": 37,
           "count": 37
         },
         "regions": {
-          "covered": 412,
-          "count": 472
+          "covered": 414,
+          "count": 475
         },
         "branches": {
-          "covered": 293,
-          "count": 368
+          "covered": 294,
+          "count": 370
         }
       },
       {
@@ -16830,12 +16830,12 @@
           "count": 30
         },
         "regions": {
-          "covered": 182,
-          "count": 195
+          "covered": 184,
+          "count": 197
         },
         "branches": {
-          "covered": 135,
-          "count": 144
+          "covered": 136,
+          "count": 146
         }
       },
       {
@@ -20060,12 +20060,12 @@
           "count": 16
         },
         "regions": {
-          "covered": 34,
-          "count": 139
+          "covered": 36,
+          "count": 143
         },
         "branches": {
           "covered": 22,
-          "count": 90
+          "count": 94
         }
       },
       {
@@ -20147,20 +20147,20 @@
       {
         "file": "src/main/pause_menu.c",
         "lines": {
-          "covered": 650,
-          "count": 686
+          "covered": 653,
+          "count": 690
         },
         "functions": {
           "covered": 14,
           "count": 19
         },
         "regions": {
-          "covered": 476,
-          "count": 489
+          "covered": 478,
+          "count": 492
         },
         "branches": {
-          "covered": 339,
-          "count": 350
+          "covered": 340,
+          "count": 352
         }
       },
       {
@@ -20185,20 +20185,20 @@
       {
         "file": "src/main/player_check.c",
         "lines": {
-          "covered": 507,
-          "count": 509
+          "covered": 511,
+          "count": 513
         },
         "functions": {
           "covered": 25,
           "count": 26
         },
         "regions": {
-          "covered": 366,
-          "count": 367
+          "covered": 369,
+          "count": 370
         },
         "branches": {
-          "covered": 248,
-          "count": 248
+          "covered": 250,
+          "count": 250
         }
       },
       {
@@ -20261,20 +20261,20 @@
       {
         "file": "src/main/player_weapon.c",
         "lines": {
-          "covered": 685,
-          "count": 685
+          "covered": 689,
+          "count": 689
         },
         "functions": {
           "covered": 37,
           "count": 37
         },
         "regions": {
-          "covered": 472,
-          "count": 472
+          "covered": 475,
+          "count": 475
         },
         "branches": {
-          "covered": 368,
-          "count": 368
+          "covered": 370,
+          "count": 370
         }
       },
       {
@@ -22771,56 +22771,56 @@
   "sources": {
     "movies": {
       "lines": {
-        "covered": 66202,
-        "count": 83977
+        "covered": 66208,
+        "count": 83989
       },
       "functions": {
         "covered": 4144,
         "count": 5046
       },
       "regions": {
-        "covered": 35131,
-        "count": 44589
+        "covered": 35137,
+        "count": 44604
       },
       "branches": {
-        "covered": 18974,
-        "count": 26444
+        "covered": 18976,
+        "count": 26456
       }
     },
     "unit_tests": {
       "lines": {
-        "covered": 79887,
-        "count": 83977
+        "covered": 79898,
+        "count": 83989
       },
       "functions": {
         "covered": 4479,
         "count": 5046
       },
       "regions": {
-        "covered": 43223,
-        "count": 44589
+        "covered": 43235,
+        "count": 44604
       },
       "branches": {
-        "covered": 25951,
-        "count": 26444
+        "covered": 25957,
+        "count": 26456
       }
     },
     "combined": {
       "lines": {
-        "covered": 82342,
-        "count": 83977
+        "covered": 82353,
+        "count": 83989
       },
       "functions": {
         "covered": 4872,
         "count": 5046
       },
       "regions": {
-        "covered": 43966,
-        "count": 44589
+        "covered": 43978,
+        "count": 44604
       },
       "branches": {
-        "covered": 26004,
-        "count": 26444
+        "covered": 26010,
+        "count": 26456
       }
     }
   }
