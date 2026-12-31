@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "created": "2026-12-22T15:54:04.013932+00:00",
-  "revision": "46c8cc2f5149afc28f887377ac2f78636753e1eb",
-  "binary_sha256": "f4f404ef4e1311eaebaf9a959d5a19cc1b1fb1fe9a41d0f5797f9c0977d17771",
+  "created": "2026-12-31T22:35:10.065738+00:00",
+  "revision": "c84099419c5b6759318875c49a5933f0bb71f980",
+  "binary_sha256": "3f5720a3030b01e0cff0c47f573d0e6d362437959fe23bec2ba4bc6ad4bbef09",
   "manifest_sha256": "09252bdacfa7f79efaba244b49ec93853179ff4909cae4bc9144c4b04b7cd14d",
   "tool_versions": {
     "llvm-profdata": "Ubuntu LLVM version 18.1.3\n  Optimized build.",
     "llvm-cov": "Ubuntu LLVM version 18.1.3\n  Optimized build."
   },
-  "ci_run": "https://github.com/sozud/mmx4/actions/runs/51099908720",
+  "ci_run": "https://github.com/sozud/mmx4/actions/runs/53048247066",
   "scope": [
     "src/main/**",
     "src/pc/placeholder.c"
   ],
   "totals": {
     "lines": {
-      "covered": 82353,
-      "count": 83989
+      "covered": 82375,
+      "count": 84011
     },
     "functions": {
       "covered": 4872,
       "count": 5046
     },
     "regions": {
-      "covered": 43978,
-      "count": 44604
+      "covered": 43990,
+      "count": 44616
     },
     "branches": {
-      "covered": 26010,
-      "count": 26456
+      "covered": 26020,
+      "count": 26466
     }
   },
   "files": [
@@ -1802,20 +1802,20 @@
     {
       "file": "src/main/items/item_11_teleporter.c",
       "lines": {
-        "covered": 142,
-        "count": 142
+        "covered": 153,
+        "count": 153
       },
       "functions": {
         "covered": 13,
         "count": 13
       },
       "regions": {
-        "covered": 53,
-        "count": 53
+        "covered": 60,
+        "count": 60
       },
       "branches": {
-        "covered": 22,
-        "count": 22
+        "covered": 28,
+        "count": 28
       }
     },
     {
@@ -2106,20 +2106,20 @@
     {
       "file": "src/main/items/item_27_boss_teleporter.c",
       "lines": {
-        "covered": 234,
-        "count": 234
+        "covered": 245,
+        "count": 245
       },
       "functions": {
         "covered": 16,
         "count": 16
       },
       "regions": {
-        "covered": 97,
-        "count": 97
+        "covered": 102,
+        "count": 102
       },
       "branches": {
-        "covered": 50,
-        "count": 50
+        "covered": 54,
+        "count": 54
       }
     },
     {
@@ -7825,8 +7825,8 @@
     }
   ],
   "unit_tests": {
-    "passed": 24170,
-    "binary_sha256": "068cbd8518453fe74848ae1f149a634e35f5485053592ecd12b1dcd4b1da82ba"
+    "passed": 24172,
+    "binary_sha256": "68933b6fb08e76d4b2f69a54c04947a694eab667cac44319688a80356c013abc"
   },
   "source_files": {
     "movies": [
@@ -9600,20 +9600,20 @@
       {
         "file": "src/main/items/item_11_teleporter.c",
         "lines": {
-          "covered": 133,
-          "count": 142
+          "covered": 140,
+          "count": 153
         },
         "functions": {
           "covered": 12,
           "count": 13
         },
         "regions": {
-          "covered": 48,
-          "count": 53
+          "covered": 53,
+          "count": 60
         },
         "branches": {
-          "covered": 17,
-          "count": 22
+          "covered": 20,
+          "count": 28
         }
       },
       {
@@ -9904,20 +9904,20 @@
       {
         "file": "src/main/items/item_27_boss_teleporter.c",
         "lines": {
-          "covered": 191,
-          "count": 234
+          "covered": 197,
+          "count": 245
         },
         "functions": {
           "covered": 15,
           "count": 16
         },
         "regions": {
-          "covered": 77,
-          "count": 97
+          "covered": 80,
+          "count": 102
         },
         "branches": {
-          "covered": 31,
-          "count": 50
+          "covered": 33,
+          "count": 54
         }
       },
       {
@@ -17069,20 +17069,20 @@
       {
         "file": "src/main/items/item_11_teleporter.c",
         "lines": {
-          "covered": 130,
-          "count": 142
+          "covered": 141,
+          "count": 153
         },
         "functions": {
           "covered": 10,
           "count": 13
         },
         "regions": {
-          "covered": 49,
-          "count": 53
+          "covered": 56,
+          "count": 60
         },
         "branches": {
-          "covered": 22,
-          "count": 22
+          "covered": 28,
+          "count": 28
         }
       },
       {
@@ -17373,20 +17373,20 @@
       {
         "file": "src/main/items/item_27_boss_teleporter.c",
         "lines": {
-          "covered": 222,
-          "count": 234
+          "covered": 233,
+          "count": 245
         },
         "functions": {
           "covered": 13,
           "count": 16
         },
         "regions": {
-          "covered": 92,
-          "count": 97
+          "covered": 97,
+          "count": 102
         },
         "branches": {
-          "covered": 50,
-          "count": 50
+          "covered": 54,
+          "count": 54
         }
       },
       {
@@ -22771,56 +22771,56 @@
   "sources": {
     "movies": {
       "lines": {
-        "covered": 66208,
-        "count": 83989
+        "covered": 66221,
+        "count": 84011
       },
       "functions": {
         "covered": 4144,
         "count": 5046
       },
       "regions": {
-        "covered": 35137,
-        "count": 44604
+        "covered": 35145,
+        "count": 44616
       },
       "branches": {
-        "covered": 18976,
-        "count": 26456
+        "covered": 18981,
+        "count": 26466
       }
     },
     "unit_tests": {
       "lines": {
-        "covered": 79898,
-        "count": 83989
+        "covered": 79920,
+        "count": 84011
       },
       "functions": {
         "covered": 4479,
         "count": 5046
       },
       "regions": {
-        "covered": 43235,
-        "count": 44604
+        "covered": 43247,
+        "count": 44616
       },
       "branches": {
-        "covered": 25957,
-        "count": 26456
+        "covered": 25967,
+        "count": 26466
       }
     },
     "combined": {
       "lines": {
-        "covered": 82353,
-        "count": 83989
+        "covered": 82375,
+        "count": 84011
       },
       "functions": {
         "covered": 4872,
         "count": 5046
       },
       "regions": {
-        "covered": 43978,
-        "count": 44604
+        "covered": 43990,
+        "count": 44616
       },
       "branches": {
-        "covered": 26010,
-        "count": 26456
+        "covered": 26020,
+        "count": 26466
       }
     }
   }
